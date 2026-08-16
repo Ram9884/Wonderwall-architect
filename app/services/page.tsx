@@ -13,9 +13,11 @@ export default function ServicesPage() {
           <span className="text-xs uppercase tracking-[0.25em] text-[#C35A38] font-medium block mb-3">
             What We Do
           </span>
-          <h1 className="font-heading text-4xl sm:text-6xl font-light text-white mb-6">
-            From First Sketch to <br />
-            <span className="italic font-serif">Final Handover.</span>
+          <h1 className="font-display text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-[1.15]">
+            From First Sketch to, <br />
+            <span className="font-serif italic font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#C35A38] via-[#E27D60] to-[#F4F1EA]">
+              Final Handover.
+            </span>
           </h1>
           <p className="text-neutral-400 text-base md:text-lg font-light leading-relaxed">
             We provide integrated architectural planning and execution services under one unified studio roof, removing contractor fragmentation.

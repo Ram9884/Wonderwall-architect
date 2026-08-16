@@ -10,8 +10,10 @@ const config: Config = {
     extend: {
       fontFamily: {
         sans: ["var(--font-inter)", "sans-serif"],
-        heading: ["var(--font-manrope)", "sans-serif"],
-        serif: ["var(--font-cormorant)", "serif"],
+        heading: ["var(--font-syne)", "var(--font-manrope)", "sans-serif"],
+        display: ["var(--font-syne)", "sans-serif"],
+        serif: ["var(--font-playfair)", "serif"],
+        outfit: ["var(--font-outfit)", "sans-serif"],
       },
       colors: {
         charcoal: "#111111",

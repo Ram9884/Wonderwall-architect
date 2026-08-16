@@ -22,9 +22,11 @@ export default function WorkPage() {
           <span className="text-xs uppercase tracking-[0.25em] text-[#C35A38] font-medium block mb-3">
             Selected Portfolio
           </span>
-          <h1 className="font-heading text-4xl sm:text-6xl font-light text-white mb-6">
-            Architecture That <br />
-            <span className="italic font-serif">Defines Living.</span>
+          <h1 className="font-display text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-[1.15]">
+            Architecture That, <br />
+            <span className="font-serif italic font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#C35A38] via-[#E27D60] to-[#F4F1EA]">
+              Defines Living.
+            </span>
           </h1>
           <p className="text-neutral-400 text-base md:text-lg font-light leading-relaxed">
             Every project represents a tailored dialogue between site geometry, daylighting orientation, structural elegance, and material tactility.

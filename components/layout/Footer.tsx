@@ -36,6 +36,7 @@ export const Footer = () => {
           <div className="md:col-span-3 space-y-4">
             <h4 className="text-xs uppercase tracking-widest text-white font-medium">Navigation</h4>
             <ul className="space-y-2.5 text-xs tracking-wider uppercase">
+              <li><Link href="/" className="hover:text-white transition-colors">Home</Link></li>
               <li><Link href="/work" className="hover:text-white transition-colors">Work</Link></li>
               <li><Link href="/services" className="hover:text-white transition-colors">Services</Link></li>
               <li><Link href="/process" className="hover:text-white transition-colors">Process</Link></li>

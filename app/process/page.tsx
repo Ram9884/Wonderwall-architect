@@ -38,9 +38,11 @@ export default function ProcessPage() {
           <span className="text-xs uppercase tracking-[0.25em] text-[#C35A38] font-medium block mb-3">
             Methodology
           </span>
-          <h1 className="font-heading text-4xl sm:text-6xl font-light text-white mb-6">
+          <h1 className="font-display text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-[1.15]">
             From Blueprint to <br />
-            <span className="italic font-serif">Structural Reality.</span>
+            <span className="font-serif italic font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#C35A38] via-[#E27D60] to-[#F4F1EA]">
+              Structural Reality.
+            </span>
           </h1>
           <p className="text-neutral-400 text-base md:text-lg font-light leading-relaxed">
             Our 4-stage process ensures transparent budgets, rigorous engineering, and zero ambiguity between design concepts and construction delivery.

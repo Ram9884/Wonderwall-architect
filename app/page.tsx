@@ -126,9 +126,11 @@ export default function HomePage() {
             <span className="text-xs uppercase tracking-[0.25em] text-[#C35A38] font-medium block mb-2">
               Capabilities
             </span>
-            <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-light">
-              From First Sketch to <br />
-              <span className="italic font-serif">Final Handover.</span>
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white mb-2 leading-tight">
+              From First Sketch to, <br />
+              <span className="font-serif italic font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#C35A38] via-[#E27D60] to-[#F4F1EA]">
+                Final Handover.
+              </span>
             </h2>
           </div>
 
